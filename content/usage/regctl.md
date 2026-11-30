@@ -83,6 +83,13 @@ regctl registry login prod.registry.example.org
 regctl image copy registry.example.org/project/dev:v1.2.3 prod.example.org/public/app:v1.2.3
 ```
 
+This can also be done with the ephemeral `--host` option:
+
+```console
+regctl --host "reg=prod.example.org,user=${username},pass=${token},hostname=registry.example.org" \
+  image copy registry.example.org/project/dev:v1.2.3 prod.example.org/public/app:v1.2.3
+```
+
 Note that since regclient is treating these as two separate registries, there may be additional overhead when copying content.
 
 ### Mirrors
