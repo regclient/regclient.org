@@ -27,18 +27,18 @@ regctl artifact tree --digest-tags ghcr.io/regclient/regsync:latest
 ## Options
 
 ```text
-      --digest-tags                     Include digest tags
+      --digest-tags[=true|false]        Include digest tags
       --external string                 Query referrers from a separate source
       --filter-annotation stringArray   Filter descriptors by annotation (key=value)
       --filter-artifact-type string     Filter descriptors by artifactType
       --format string                   Format output with go template syntax (default "{{printPretty .}}")
-      --slow-referrers                  Search for referrers with slower queries
+      --slow-referrers[=true|false]     Search for referrers with slower queries
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

@@ -30,16 +30,16 @@ regctl index add registry.example.org/repo:v1 --ref registry.example.org/repo:ar
       --desc-annotation stringArray   Annotation to add to descriptors of new entries
       --desc-platform string          Platform to set in descriptors of new entries
       --digest stringArray            Digest to add
-      --digest-tags                   Include digest tags
+      --digest-tags[=true|false]      Include digest tags
       --platform stringArray          Platforms to include from ref
       --ref stringArray               References to add
-      --referrers                     Include referrers
+      --referrers[=true|false]        Include referrers
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

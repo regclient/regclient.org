@@ -18,13 +18,13 @@ regsync check [flags]
 ## Options
 
 ```text
-      --abort-on-error   Immediately abort on any errors
-  -c, --config string    Config file
+      --abort-on-error[=true|false]   Immediately abort on any errors
+  -c, --config string                 Config file
 ```
 
 ## Options from parent commands
 
 ```text
-      --logopt stringArray   Log options
+      --logopt stringArray   Log options (json, stdout)
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "INFO")
 ```

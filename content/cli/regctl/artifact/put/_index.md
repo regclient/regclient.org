@@ -45,24 +45,24 @@ regctl artifact put \
 ```text
       --annotation stringArray        Annotation to include on manifest
       --artifact-type string          Artifact type (recommended)
-      --by-digest                     Push manifest by digest instead of tag
+      --by-digest[=true|false]        Push manifest by digest instead of tag
       --config-file string            Filename for config content
       --config-type string            Config mediaType
       --external string               Push referrers to a separate repository
   -f, --file stringArray              Artifact filename
   -m, --file-media-type stringArray   Set the mediaType for the individual files
-      --file-title                    Include a title annotation with the filename
+      --file-title[=true|false]       Include a title annotation with the filename
       --format string                 Format output with go template syntax
-      --index                         Create/append artifact to an index
+      --index[=true|false]            Create/append artifact to an index
   -p, --platform string               Specify platform of a subject (e.g. linux/amd64 or local)
-      --strip-dirs                    Strip directories from filenames in file-title
+      --strip-dirs[=true|false]       Strip directories from filenames in file-title
       --subject string                Set the subject to a reference (used for referrer queries)
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

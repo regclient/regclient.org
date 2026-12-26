@@ -17,14 +17,14 @@ regsync once [flags]
 ## Options
 
 ```text
-      --abort-on-error   Immediately abort on any errors
-  -c, --config string    Config file
-      --missing          Only copy tags that are missing on target
+      --abort-on-error[=true|false]   Immediately abort on any errors
+  -c, --config string                 Config file
+      --missing[=true|false]          Only copy tags that are missing on target
 ```
 
 ## Options from parent commands
 
 ```text
-      --logopt stringArray   Log options
+      --logopt stringArray   Log options (json, stdout)
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "INFO")
 ```

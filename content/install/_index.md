@@ -242,8 +242,8 @@ for cmd in regctl regsync regbot; do
     "$(regctl image digest ghcr.io/regclient/${cmd}:${tag})"
 
   cmp_digest "${cmd} alpine" \
-    "$(regctl image digest ocidir://output/${cmd}:scratch)" \
-    "$(regctl image digest ghcr.io/regclient/${cmd}:${tag})"
+    "$(regctl image digest ocidir://output/${cmd}:alpine)" \
+    "$(regctl image digest ghcr.io/regclient/${cmd}:${tag_alpine})"
 done
 ```
 

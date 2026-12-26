@@ -32,17 +32,17 @@ fi
 ## Options
 
 ```text
-      --base string       Base image reference (including tag)
-      --digest string     Base image digest (checks if digest matches base)
-      --no-config         Skip check of config history
-  -p, --platform string   Specify platform (e.g. linux/amd64 or local)
-      --quiet             Do not output to stdout
+      --base string              Base image reference (including tag)
+      --digest string            Base image digest (checks if digest matches base)
+      --no-config[=true|false]   Skip check of config history
+  -p, --platform string          Specify platform (e.g. linux/amd64 or local)
+      --quiet[=true|false]       Do not output to stdout
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

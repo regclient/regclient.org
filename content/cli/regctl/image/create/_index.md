@@ -28,7 +28,7 @@ regctl image create ocidir://new-image:scratch
 
 ```text
       --annotation stringArray   Annotation to set on manifest
-      --by-digest                Push manifest by digest instead of tag
+      --by-digest[=true|false]   Push manifest by digest instead of tag
       --created string           Created timestamp to set (use "now" or RFC3339 syntax)
       --format string            Format output with go template syntax
       --label stringArray        Labels to set in the image config
@@ -39,7 +39,7 @@ regctl image create ocidir://new-image:scratch
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

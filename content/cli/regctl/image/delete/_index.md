@@ -39,15 +39,15 @@ regctl manifest delete --referrers \
 ## Options
 
 ```text
-      --force-tag-dereference   Dereference the a tag to a digest, this is unsafe
-      --ignore-missing          Ignore errors if manifest is missing
-      --referrers               Check for referrers, recommended when deleting artifacts
+      --force-tag-dereference[=true|false]   Dereference the a tag to a digest, this is unsafe
+      --ignore-missing[=true|false]          Ignore errors if manifest is missing
+      --referrers[=true|false]               Check for referrers, recommended when deleting artifacts
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

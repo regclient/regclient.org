@@ -32,17 +32,17 @@ regctl repo copy --include 'v1\\.2.*' registry-a.example.org/repo registry-b.exa
 ## Options
 
 ```text
-      --concurrent int        Number of concurrent images to copy (default 2)
-      --exclude stringArray   Exclude tags by regexp
-      --include stringArray   Include tags by regexp
-      --new-tags              Only copy tags that do not exist in destination repo
-      --referrers             Include referrers
+      --concurrent int           Number of concurrent images to copy (default 2)
+      --exclude stringArray      Exclude tags by regexp
+      --include stringArray      Include tags by regexp
+      --new-tags[=true|false]    Only copy tags that do not exist in destination repo
+      --referrers[=true|false]   Include referrers
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

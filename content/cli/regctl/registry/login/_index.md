@@ -29,16 +29,16 @@ echo "${token}" | regctl registry login ghcr.io -u "${username}" --pass-stdin
 ## Options
 
 ```text
-  -p, --pass string   Password
-      --pass-stdin    Read password from stdin
-      --skip-check    Skip checking connectivity to the registry
-  -u, --user string   Username
+  -p, --pass string               Password
+      --pass-stdin[=true|false]   Read password from stdin
+      --skip-check[=true|false]   Skip checking connectivity to the registry
+  -u, --user string               Username
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

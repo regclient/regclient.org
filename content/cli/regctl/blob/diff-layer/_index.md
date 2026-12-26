@@ -24,15 +24,15 @@ regctl blob diff-layer \
 ## Options
 
 ```text
-      --context int        Lines of context (default 3)
-      --context-full       Show all lines of context
-      --ignore-timestamp   Ignore timestamps on files
+      --context int                     Lines of context (default 3)
+      --context-full[=true|false]       Show all lines of context
+      --ignore-timestamp[=true|false]   Ignore timestamps on files
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

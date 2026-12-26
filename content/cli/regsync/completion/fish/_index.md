@@ -25,12 +25,12 @@ regsync completion fish [flags]
 ## Options
 
 ```text
-      --no-descriptions   disable completion descriptions
+      --no-descriptions[=true|false]   disable completion descriptions
 ```
 
 ## Options from parent commands
 
 ```text
-      --logopt stringArray   Log options
+      --logopt stringArray   Log options (json, stdout)
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "INFO")
 ```

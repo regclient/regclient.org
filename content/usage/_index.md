@@ -22,6 +22,7 @@ regclient extends the typical image reference to make it easier to access data i
 - **OCI Layout**
   - The prefix `ocidir://` on a reference accesses content in an OCI Layout on the local filesystem.
   - The path is absolute when there is a third slash. `ocidir:///tmp/name:tag` refers to `/tmp/name`, while `ocidir://name:tag` or `ocidir://./name:tag` refers to the `./name` directory.
+  - On Windows, use a `/` for path separators. Absolute paths with a drive letter may be in the form `ocidir://c:/path/name:tag` to reference the directory `c:\path\name`.
   - Multiple tags or digests may be pushed/pulled to the same directory, making it equivalent to a repository on a registry.
   - regclient performs a garbage collection after writing to an OCI Layout, deleting unreferenced content in the blob store.
   - See the [OCI Layout documentation](https://github.com/opencontainers/image-spec/blob/main/image-layout.md) for details of this directory structure.
