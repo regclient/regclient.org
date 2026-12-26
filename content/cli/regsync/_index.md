@@ -21,6 +21,6 @@ More details at <https://github.com/regclient/regclient>
 ## Options
 
 ```text
-      --logopt stringArray   Log options
+      --logopt stringArray   Log options (json, stdout)
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "INFO")
 ```

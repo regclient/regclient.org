@@ -22,7 +22,7 @@ regbot completion powershell [flags]
 ## Options
 
 ```text
-      --no-descriptions   disable completion descriptions
+      --no-descriptions[=true|false]   disable completion descriptions
 ```
 
 ## Options from parent commands

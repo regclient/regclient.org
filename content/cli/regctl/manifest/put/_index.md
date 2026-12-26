@@ -28,15 +28,15 @@ regctl manifest put \
 ## Options
 
 ```text
-      --by-digest             Push manifest by digest instead of tag
-  -t, --content-type string   Specify content-type (e.g. application/vnd.docker.distribution.manifest.v2+json)
-      --format string         Format output with go template syntax
+      --by-digest[=true|false]   Push manifest by digest instead of tag
+  -t, --content-type string      Specify content-type (e.g. application/vnd.docker.distribution.manifest.v2+json)
+      --format string            Format output with go template syntax
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

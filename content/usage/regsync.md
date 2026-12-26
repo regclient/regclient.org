@@ -458,3 +458,10 @@ Log output is always sent to stderr.
 ```console
 regsync check -c regsync-debug.yml -v trace --logopt json
 ```
+
+Logs can also be redirected to stdout, which may be useful for machine parsing of the output.
+For example, the following will show the statistics from the various "Sync finished" lines using `jq`:
+
+```console
+regsync once -c regsync.yml --logopt json --logopt stdout | jq '. | select(.msg == "Sync finished")'
+```

@@ -32,15 +32,15 @@ regctl manifest get golang --platform windows/amd64,osver=10.0.17763.4974
 ## Options
 
 ```text
-      --format string     Format output with go template syntax (use "raw-body" for the original manifest) (default "{{printPretty .}}")
-  -p, --platform string   Specify platform (e.g. linux/amd64 or local)
-      --require-list      Deprecated: Fail if manifest list is not received
+      --format string               Format output with go template syntax (use "raw-body" for the original manifest) (default "{{printPretty .}}")
+  -p, --platform string             Specify platform (e.g. linux/amd64 or local)
+      --require-list[=true|false]   Deprecated: Fail if manifest list is not received
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

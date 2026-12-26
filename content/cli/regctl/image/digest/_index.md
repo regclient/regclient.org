@@ -31,16 +31,16 @@ regctl manifest head alpine --format raw-headers
 ## Options
 
 ```text
-      --format string     Format output with go template syntax (use "raw-body" for the original manifest)
-  -p, --platform string   Specify platform (e.g. linux/amd64 or local, requires a get request)
-      --require-digest    Fallback to a GET request if digest is not received (default true)
-      --require-list      Fail if manifest list is not received
+      --format string                 Format output with go template syntax (use "raw-body" for the original manifest)
+  -p, --platform string               Specify platform (e.g. linux/amd64 or local, requires a get request)
+      --require-digest[=true|false]   Fallback to a GET request if digest is not received (default true)
+      --require-list[=true|false]     Fail if manifest list is not received
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

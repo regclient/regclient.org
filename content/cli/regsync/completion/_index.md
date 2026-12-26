@@ -19,6 +19,6 @@ See each sub-command's help for details on how to use the generated script.
 ## Options from parent commands
 
 ```text
-      --logopt stringArray   Log options
+      --logopt stringArray   Log options (json, stdout)
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "INFO")
 ```

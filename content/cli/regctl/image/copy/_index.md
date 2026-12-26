@@ -49,21 +49,21 @@ regctl image copy --platform windows/amd64,osver=10.0.17763.4974 --include-exter
 ## Options
 
 ```text
-      --digest-tags            Include digest tags ("sha256-<digest>.*") when copying manifests
-      --fast                   Fast check, skip referrers and digest tag checks when image exists, overrides force-recursive
-      --force-recursive        Force recursive copy of image, repairs missing nested blobs and manifests
-      --format string          Format output with go template syntax
-      --include-external       Include external layers
-  -p, --platform string        Specify platform (e.g. linux/amd64 or local)
-      --referrers              Include referrers
-      --referrers-src string   External source for referrers
-      --referrers-tgt string   External target for referrers
+      --digest-tags[=true|false]        Include digest tags ("sha256-<digest>.*") when copying manifests
+      --fast[=true|false]               Fast check, skip referrers and digest tag checks when image exists, overrides force-recursive
+      --force-recursive[=true|false]    Force recursive copy of image, repairs missing nested blobs and manifests
+      --format string                   Format output with go template syntax
+      --include-external[=true|false]   Include external layers
+  -p, --platform string                 Specify platform (e.g. linux/amd64 or local)
+      --referrers[=true|false]          Include referrers
+      --referrers-src string            External source for referrers
+      --referrers-tgt string            External target for referrers
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

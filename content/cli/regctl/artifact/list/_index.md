@@ -32,22 +32,22 @@ regctl artifact list registry.example.com/repo:v1 --format '{{jsonPretty .Manife
 ## Options
 
 ```text
-      --digest-tags                     Include digest tags
+      --digest-tags[=true|false]        Include digest tags
       --external string                 Query referrers from a separate source
       --filter-annotation stringArray   Filter descriptors by annotation (key=value)
       --filter-artifact-type string     Filter descriptors by artifactType
       --format string                   Format output with go template syntax (default "{{printPretty .}}")
-      --latest                          Sort using the OCI created annotation
+      --latest[=true|false]             Sort using the OCI created annotation
   -p, --platform string                 Specify platform (e.g. linux/amd64 or local)
-      --slow-referrers                  Search for referrers with slower queries
+      --slow-referrers[=true|false]     Search for referrers with slower queries
       --sort-annotation string          Annotation used for sorting results
-      --sort-desc                       Sort in descending order
+      --sort-desc[=true|false]          Sort in descending order
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

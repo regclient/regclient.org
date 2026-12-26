@@ -59,50 +59,50 @@ regctl image mod registry.example.org/regctl:v0.5.1-alpine \
 ## Options
 
 ```text
-      --annotation stringArray        set an annotation (name=value, omit value to delete, prefix with platform list [p1,p2] or [*] for all images)
-      --annotation-base stringArray   set base image annotations (image/name:tag,sha256:digest)
-      --annotation-promote            promote common annotations from child images to index
-      --author string                 set image author
-      --buildarg-rm string            delete a build arg
-      --buildarg-rm-regex string      delete a build arg with a regex value
-      --config-cmd string             set command in the config (json array or string, empty string to delete)
-      --config-entrypoint string      set entrypoint in the config (json array or string, empty string to delete)
-      --config-platform string        set platform on the config (not recommended for an index of multiple images)
-      --config-time string            set timestamp for the config
-      --create string                 Create image or tag
-      --data-max stringArray          sets or removes descriptor data field (size in bytes)
-      --digest-algo stringArray       change the digest algorithm (sha256, sha512)
-      --env stringArray               set an environment variable (name=value, omit value to delete, prefix with platform list [p1,p2] for subset of images)
-      --expose-add stringArray        add an exposed port
-      --expose-rm stringArray         delete an exposed port
-      --external-urls-rm              remove external url references from layers (first copy image with "--include-external")
-      --file-tar-time stringArray     timestamp for contents of a tar file within a layer, set filename=${name} with time options
-      --label stringArray             set an label (name=value, omit value to delete, prefix with platform list [p1,p2] for subset of images)
-      --label-to-annotation           set annotations from labels
-      --layer-add string              add a new layer (tar=file,dir=directory,platform=val)
-      --layer-compress string         change layer compression (gzip, none, zstd)
-      --layer-rm-created-by string    delete a layer based on history (created by string is a regex)
-      --layer-rm-index uint           delete a layer from an image (index begins at 0)
-      --layer-strip-file string       delete a file or directory from all layers
-      --layer-time string             set timestamp for the layer contents
-      --rebase                        rebase an image using OCI annotations
-      --rebase-ref string             rebase an image with base references (base:old,base:new)
-      --replace                       Replace tag (ignored when "create" is used)
-      --reproducible                  fix tar headers for reproducibility
-      --time string                   set timestamp for both the config and layers
-      --to-docker                     convert to Docker schema2 media types
-      --to-oci                        convert to OCI media types
-      --to-oci-referrers              convert to OCI referrers
-      --user string                   set default user (username, uid, with optional colon and group/gid value)
-      --volume-add stringArray        add a volume definition
-      --volume-rm stringArray         delete a volume definition
-      --workdir string                set default workdir path
+      --annotation stringArray             set an annotation (name=value, omit value to delete, prefix with platform list [p1,p2] or [*] for all images)
+      --annotation-base stringArray        set base image annotations (image/name:tag,sha256:digest)
+      --annotation-promote[=true|false]    promote common annotations from child images to index
+      --author string                      set image author
+      --buildarg-rm string                 delete a build arg
+      --buildarg-rm-regex string           delete a build arg with a regex value
+      --config-cmd string                  set command in the config (json array or string, empty string to delete)
+      --config-entrypoint string           set entrypoint in the config (json array or string, empty string to delete)
+      --config-platform string             set platform on the config (not recommended for an index of multiple images)
+      --config-time string                 set timestamp for the config
+      --create string                      Create image or tag
+      --data-max stringArray               sets or removes descriptor data field (size in bytes)
+      --digest-algo stringArray            change the digest algorithm (sha256, sha512)
+      --env stringArray                    set an environment variable (name=value, omit value to delete, prefix with platform list [p1,p2] for subset of images)
+      --expose-add stringArray             add an exposed port
+      --expose-rm stringArray              delete an exposed port
+      --external-urls-rm[=true|false]      remove external url references from layers (first copy image with "--include-external")
+      --file-tar-time stringArray          timestamp for contents of a tar file within a layer, set filename=${name} with time options
+      --label stringArray                  set an label (name=value, omit value to delete, prefix with platform list [p1,p2] for subset of images)
+      --label-to-annotation[=true|false]   set annotations from labels
+      --layer-add string                   add a new layer (tar=file,dir=directory,platform=val)
+      --layer-compress string              change layer compression (gzip, none, zstd)
+      --layer-rm-created-by string         delete a layer based on history (created by string is a regex)
+      --layer-rm-index uint                delete a layer from an image (index begins at 0)
+      --layer-strip-file string            delete a file or directory from all layers
+      --layer-time string                  set timestamp for the layer contents
+      --rebase[=true|false]                rebase an image using OCI annotations
+      --rebase-ref string                  rebase an image with base references (base:old,base:new)
+      --replace[=true|false]               Replace tag (ignored when "create" is used)
+      --reproducible[=true|false]          fix tar headers for reproducibility
+      --time string                        set timestamp for both the config and layers
+      --to-docker[=true|false]             convert to Docker schema2 media types
+      --to-oci[=true|false]                convert to OCI media types
+      --to-oci-referrers[=true|false]      convert to OCI referrers
+      --user string                        set default user (username, uid, with optional colon and group/gid value)
+      --volume-add stringArray             add a volume definition
+      --volume-rm stringArray              delete a volume definition
+      --workdir string                     set default workdir path
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")

@@ -15,8 +15,8 @@ regbot server [flags]
 ## Options
 
 ```text
-  -c, --config string   Config file
-      --dry-run         Dry Run, skip all external actions
+  -c, --config string          Config file
+      --dry-run[=true|false]   Dry Run, skip all external actions
 ```
 
 ## Options from parent commands

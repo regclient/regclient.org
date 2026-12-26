@@ -45,23 +45,23 @@ regctl index create registry.example.org/library/golang:windows \
 ```text
       --annotation stringArray        Annotation to set on manifest
       --artifact-type string          Include an artifactType value
-      --by-digest                     Push manifest by digest instead of tag
+      --by-digest[=true|false]        Push manifest by digest instead of tag
       --desc-annotation stringArray   Annotation to add to descriptors of new entries
       --desc-platform string          Platform to set in descriptors of new entries
       --digest stringArray            Digest to include in new index
-      --digest-tags                   Include digest tags
+      --digest-tags[=true|false]      Include digest tags
       --format string                 Format output with go template syntax
   -m, --media-type string             Media-type for manifest list or OCI Index (default "application/vnd.oci.image.index.v1+json")
       --platform stringArray          Platforms to include from ref
       --ref stringArray               References to include in new index
-      --referrers                     Include referrers
+      --referrers[=true|false]        Include referrers
       --subject string                Specify a subject tag or digest (this manifest must already exist in the repo)
 ```
 
 ## Options from parent commands
 
 ```text
-      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled)
+      --host stringArray     Registry hosts to add (reg=registry,user=username,pass=password,tls=enabled,hostname=host)
       --logopt stringArray   Log options
       --user-agent string    Override user agent
   -v, --verbosity string     Log level (trace, debug, info, warn, error) (default "WARN")
